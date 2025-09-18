@@ -1,0 +1,382 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1755785022987
+  modified: 1755785022987
+  description: ""
+collection:
+  - name: biblioteca
+    meta:
+      id: fld_fb374e1d43944c5f984717d92f089d91
+      created: 1755785968527
+      modified: 1756992629836
+      sortKey: -1755785968527
+      description: ""
+    children:
+      - name: usuarios
+        meta:
+          id: fld_2dc848585dd74ebbb7586d3118b7bfb9
+          created: 1755785985488
+          modified: 1755785985488
+          sortKey: -1755785985488
+          description: ""
+      - name: livros
+        meta:
+          id: fld_a6e9e502578e4b13a972ddb8f183f8de
+          created: 1756389413827
+          modified: 1756992594711
+          sortKey: -1756389413827
+          description: ""
+  - name: Escola
+    meta:
+      id: fld_60f62901eb03432b94fbc21c1e7a87b1
+      created: 1756992642792
+      modified: 1756992642792
+      sortKey: -1756992642792
+      description: ""
+    children:
+      - name: disciplina
+        meta:
+          id: fld_0f89f46a607f435da649a5d646db5e44
+          created: 1756992887176
+          modified: 1756992887176
+          sortKey: -1756992887176
+          description: ""
+      - name: disciplinasturmas
+        meta:
+          id: fld_ef899a0beedf4294bcbb2009b1c9851d
+          created: 1756992937741
+          modified: 1756992937741
+          sortKey: -1756992937741
+          description: ""
+      - name: professores
+        meta:
+          id: fld_96a916efa5f243978faf6e862f05bf28
+          created: 1756993088702
+          modified: 1756993088702
+          sortKey: -1756992912458.5
+          description: ""
+      - name: turmas
+        meta:
+          id: fld_19b0d23084ef4ccc939a341f9360fe80
+          created: 1756993099334
+          modified: 1756993099334
+          sortKey: -1756992899817.25
+          description: ""
+  - name: Hotel
+    meta:
+      id: fld_ba8fc56d779949949ca6def91779879a
+      created: 1757608849343
+      modified: 1757608849343
+      sortKey: -1757608849343
+      description: ""
+  - name: Avaliacao
+    meta:
+      id: fld_8f324bbf7b3045d7b840b7a6c2d7c180
+      created: 1758200802112
+      modified: 1758200802112
+      sortKey: -1758200802112
+      description: ""
+    children:
+      - name: cadastro
+        meta:
+          id: fld_cffcaf9a566445a3b5441c3127085ccc
+          created: 1758200849753
+          modified: 1758200849753
+          sortKey: -1758200849753
+          description: ""
+        children:
+          - url: http://localhost:3000/cadastro
+            name: Listar
+            meta:
+              id: req_97194e37a5524c5e8b114211dd93d0d0
+              created: 1758200920969
+              modified: 1758201578449
+              isPrivate: false
+              description: ""
+              sortKey: -1758200920969
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/cadastro/12345
+            name: Buscar
+            meta:
+              id: req_a9a46baa7a3d46c6ba1456a07fed7213
+              created: 1758200926461
+              modified: 1758201613943
+              isPrivate: false
+              description: ""
+              sortKey: -1758200926461
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: produtos
+        meta:
+          id: fld_088527879ed645838bf835edc9742854
+          created: 1758200858420
+          modified: 1758200858420
+          sortKey: -1758200858420
+          description: ""
+        children:
+          - url: http://localhost:3000/produtos
+            name: listar
+            meta:
+              id: req_6d72cb9c93764c17bb9337d03ebaa95d
+              created: 1758200963110
+              modified: 1758202087130
+              isPrivate: false
+              description: ""
+              sortKey: -1758200963110
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto
+            name: cadastrar
+            meta:
+              id: req_2b549db7e6b647a49297081f55892252
+              created: 1758200967189
+              modified: 1758204316658
+              isPrivate: false
+              description: ""
+              sortKey: -1758200967189
+            method: POST
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto/02
+            name: apagar
+            meta:
+              id: req_681f65f3d9da4f5b8ff323bc33b16050
+              created: 1758200970844
+              modified: 1758202718974
+              isPrivate: false
+              description: ""
+              sortKey: -1758200970844
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos
+            name: atualizar
+            meta:
+              id: req_37ad2994bc4f4c2ab9fece09846af806
+              created: 1758200972784
+              modified: 1758202401070
+              isPrivate: false
+              description: ""
+              sortKey: -1758200972784
+            method: PUT
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto/02
+            name: alterar
+            meta:
+              id: req_d8e2d71ace7341d28f6ec8121c8d8e78
+              created: 1758200975654
+              modified: 1758202395150
+              isPrivate: false
+              description: ""
+              sortKey: -1758200975654
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: registrocompra
+        meta:
+          id: fld_0fe460a5f2824c50bf4b15c99c575412
+          created: 1758200869255
+          modified: 1758200869255
+          sortKey: -1758200869255
+          description: ""
+        children:
+          - url: http://localhost:3000/registrocompra
+            name: listar
+            meta:
+              id: req_8a102bf620b2419c9a68633e66bb772e
+              created: 1758201077181
+              modified: 1758202110980
+              isPrivate: false
+              description: ""
+              sortKey: -1758201077181
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/registrocompra/56789
+            name: buscar
+            meta:
+              id: req_e38efc7dd60f4566bb040bb176f7d0b5
+              created: 1758201094955
+              modified: 1758202210269
+              isPrivate: false
+              description: ""
+              sortKey: -1758201094955
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/registrocompras
+            name: atualizar
+            meta:
+              id: req_5c133a2e23b34029a15ff3419c9312d8
+              created: 1758201097224
+              modified: 1758202668523
+              isPrivate: false
+              description: ""
+              sortKey: -1758201097224
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                        "Nome completo":"Maria julia nunes",
+                        "Cpf":"12345",
+                        "Codigo do Item comprado":"02",     
+                        "Quantidade":"4",
+                        "Data da compra":"12/09/2025",
+                        "status":"enviado"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/registrocompras/56789
+            name: alterar
+            meta:
+              id: req_3433207beffe409da2bf668d55cdb643
+              created: 1758201099118
+              modified: 1758204515659
+              isPrivate: false
+              description: ""
+              sortKey: -1758201099118
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785138488
+    modified: 1755785138488
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785138482
+    modified: 1755785138482
+    isPrivate: false
